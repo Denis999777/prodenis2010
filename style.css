@@ -1,0 +1,75 @@
+@font-face {
+    font-family: denis;
+    src: url(fonts/PlaywriteINGuides-Regular.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    height: 100vh;
+    background-color: #9c9c9c;
+}
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    font-family: denis;
+
+}
+.btn{
+    background-color: #ffe600;
+    color: black;
+    width: 155px;
+    height: 25px;
+    border: 0;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.bty{
+    background-color: #ffffff00;
+    color: aliceblue;
+    width: 155px;
+    height: 25px;
+    border: 1px solid white;
+    border-radius: 15px;
+    font-size: 12px;
+
+}
+.headr{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 40vh;
+}
+.cam{
+    margin-top: 30px;
+    color: rgb(255, 255, 255);
+}
+.zagaljvok{
+    color: aliceblue;
+}
+.svg_imag{
+    fill: yellow;
+}
+main{
+    height: 100vh;
+    background-color: #414040;
+}
+.cart_one{
+    display: flex;
+    align-items: center;
+}
+.cart_two{
+    display: flex;
+    align-items: center;
+}
+.cart_three{
+    display: flex;
+    align-items: center;
+}
+.peple{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
